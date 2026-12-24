@@ -1,10 +1,7 @@
 Salvar  protocolos en trabajo de los equipos.
 Procedimiento de salvar los protocolos:
  
-
-{{:tabla.jpg?400|}}
-
-
+ ![alt](https://github.com/paulinoweb/probando_github/blob/main/tabla1.jpg)
 
 En todos los casos: X.X  representa la versión del  programa que se encuentra instalada.
 Si el sistema de Archivos es de 64 bits en lugar de C:\Archivos de programa. Buscas en los programas se localizan en C:\Archivos de programa (x86) siendo el  resto de la ruta igual a la señalada.
