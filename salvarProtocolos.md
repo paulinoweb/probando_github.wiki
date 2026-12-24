@@ -2,7 +2,7 @@ Salvar  protocolos en trabajo de los equipos.
 Procedimiento de salvar los protocolos:
  
 
-![alt](url){{:tabla.jpg?400|}}
+{{:tabla.jpg?400|}}
 
 
 
