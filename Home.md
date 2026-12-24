@@ -1,7 +1,4 @@
 Aqui  voy a poner los documentos que quiero compartir
-
-ver si se ve desde afuera
-
   * [[start|Welcome]]
   * [[SoftWare]]
     * [[Programas de aplicacion]]
@@ -15,4 +12,6 @@ ver si se ve desde afuera
   * [[Contactos]]
   * [[syntax|Wiki Syntax]]
 
+ver si se ve desde afuera
 
+   
