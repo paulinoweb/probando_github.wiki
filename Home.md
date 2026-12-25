@@ -1,9 +1,8 @@
-Aqui  voy a poner los documentos que quiero compartir
-  * [[start|Welcome]]
+ 
   * [[SoftWare]]
     * [[Programas de aplicacion]]
     * [[salvarProtocolos]]
-    * [[Progamas de chequeo]]
+    * [[Programas de chequeo]]
   * [[Informaciones]]
     * [[Recordatorios importantes]]
     * [[Documentos Oficiales]]
@@ -12,8 +11,8 @@ Aqui  voy a poner los documentos que quiero compartir
        * [[Manuales]]
        * [[Registros en blanco]]
   * [[Contactos]]
-  * [[syntax|Wiki Syntax]]
-
-ver si se ve desde afuera
+   
+[![Manuakes](https://github.com/paulinoweb/probando_github/blob/main/Manuales.png)(https://github.com/paulinoweb/probando_github/wiki/Manuales)
+ 
 
    
