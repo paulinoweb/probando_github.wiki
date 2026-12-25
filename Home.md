@@ -9,6 +9,8 @@ Aqui  voy a poner los documentos que quiero compartir
     * [[Documentos Oficiales]]
        * [[ensayos tecnicos]]
        * [[Intruciones de instalacion]]
+       * [[Manuales]]
+       * [[Registros en blanco]]
   * [[Contactos]]
   * [[syntax|Wiki Syntax]]
 
